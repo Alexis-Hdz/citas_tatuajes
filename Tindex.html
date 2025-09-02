@@ -1,0 +1,155 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lex_tatto17 | Tatuador</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #1f1f1f;
+      padding: 20px 0;
+    }
+    h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    p {
+      margin: 10px 20px;
+      font-size: 1.2em;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1em;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn:hover {
+      background-color: #d81b60;
+    }
+
+    .agenda {
+      padding: 30px 20px;
+      max-width: 500px;
+      margin: auto;
+      text-align: left;
+    }
+
+    .agenda h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .agenda .btn {
+      width: 100%;
+    }
+
+    .whatsapp-btn {
+      margin-top: 15px;
+      background-color: #25D366;
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #1ebe5d;
+    }
+
+    footer {
+      padding: 20px;
+      background-color: #1f1f1f;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lex_tatto17</h1>
+    <p>Artista del tatuaje especializado en diseños únicos, realismo y tinta con estilo.</p>
+    <a class="btn" href="https://www.instagram.com/lex_tatto17" target="_blank">Ver mi Instagram</a>
+  </header>
+
+  <section class="agenda">
+    <h2>Agenda tu cita</h2>
+    <form action="https://formsubmit.co/ah0301399@gmail.com" method="POST">
+      <!-- Configuración oculta para FormSubmit -->
+      <input type="hidden" name="_subject" value="Nueva solicitud de tatuaje">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="mensaje">Descripción del tatuaje</label>
+        <textarea id="mensaje" name="mensaje" required placeholder="Ej. tamaño, estilo, zona del cuerpo..."></textarea>
+      </div>
+      <button type="submit" class="btn">Enviar solicitud</button>
+    </form>
+
+    <!-- Botón de WhatsApp como respaldo -->
+    <a class="btn whatsapp-btn" href="https://wa.me/525566642141?text=Hola%20Lex,%20quiero%20agendar%20una%20cita%20para%20un%20tatuaje" target="_blank">
+      Contactar por WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lex_tatto17. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Mensaje motivacional aleatorio
+    const mensajes = [
+      "Tu piel, mi lienzo. ¡Gracias por confiar en mi arte!",
+      "Cada tatuaje tiene una historia. ¿Cuál es la tuya?",
+      "El arte vive en la piel para siempre."
+    ];
+
+    const mensaje = mensajes[Math.floor(Math.random() * mensajes.length)];
+    const p = document.createElement("p");
+    p.textContent = mensaje;
+    document.body.insertBefore(p, document.querySelector(".agenda"));
+  </script>
+
+</body>
+</html>
